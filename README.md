@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,java,python,bash,linux,docker,cloudflare,githubactions,git,ubuntu,vscode&&perline=14" alt="My Skills"/>
+    <img src="https://skillicons.dev/icons?i=kotlin,java,python,react,bash,linux,docker,cloudflare,githubactions,git,ubuntu,vscode&&perline=14" alt="My Skills"/>
   </a>
 </p>
 
