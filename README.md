@@ -24,7 +24,7 @@
 
 <p align="center">
 <details align="center">
- <summary>GitHub Stats</summary>
+ <summary>GitHub Statistics</summary>
 <p align="center">
 <a href="https://github.com/cyb3rgh05t" width="100%">
     <img alt="GitHub Stats Big" src="./github-metrics.svg">
